@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy
+scikit-learn>=1.4
+matplotlib
+joblib
+# for notebooks/lstm_narratives_colab.ipynb (preinstalled in Colab)
+# tensorflow>=2.15

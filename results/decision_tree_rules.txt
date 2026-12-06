@@ -1,0 +1,25 @@
+|--- flag__has_passenger <= 0.50
+|   |--- flag__flag_cp_contact_area_front_right <= 0.50
+|   |   |--- flag__flag_sv_contact_area_front <= 0.50
+|   |   |   |--- num__sv_speed_mph <= 0.58
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- num__sv_speed_mph >  0.58
+|   |   |   |   |--- class: 0
+|   |   |--- flag__flag_sv_contact_area_front >  0.50
+|   |   |   |--- class: 0
+|   |--- flag__flag_cp_contact_area_front_right >  0.50
+|   |   |--- cat__state_CA <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- cat__state_CA >  0.50
+|   |   |   |--- class: 0
+|--- flag__has_passenger >  0.50
+|   |--- flag__flag_cp_contact_area_unknown <= 0.50
+|   |   |--- flag__flag_cp_contact_area_right <= 0.50
+|   |   |   |--- cat__state_TX <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- cat__state_TX >  0.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |--- flag__flag_cp_contact_area_right >  0.50
+|   |   |   |--- class: 0
+|   |--- flag__flag_cp_contact_area_unknown >  0.50
+|   |   |--- class: 0

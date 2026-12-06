@@ -1,0 +1,156 @@
+{
+  "best_model": "Logistic Regression",
+  "threshold": 0.6340977672524744,
+  "confusion_matrix": {
+    "TN": 262,
+    "FP": 46,
+    "FN": 12,
+    "TP": 24
+  },
+  "test_size": 344,
+  "test_injuries": 36,
+  "by_crash_with": {
+    "Heavy Truck": {
+      "n": 32,
+      "injuries": 3,
+      "recall": 0.33,
+      "precision": 0.5
+    },
+    "Other Fixed Object": {
+      "n": 19,
+      "injuries": 2,
+      "recall": 0.5,
+      "precision": 1.0
+    },
+    "Passenger Car": {
+      "n": 106,
+      "injuries": 8,
+      "recall": 0.75,
+      "precision": 0.24
+    },
+    "Pickup Truck": {
+      "n": 32,
+      "injuries": 3,
+      "recall": 0.0,
+      "precision": 0.0
+    },
+    "SUV": {
+      "n": 89,
+      "injuries": 16,
+      "recall": 0.81,
+      "precision": 0.45
+    }
+  },
+  "by_company": {
+    "Waymo LLC": {
+      "n": 276,
+      "injuries": 32,
+      "recall": 0.66,
+      "precision": 0.35
+    },
+    "Zoox, Inc.": {
+      "n": 19,
+      "injuries": 2,
+      "recall": 1.0,
+      "precision": 0.4
+    }
+  },
+  "by_sv_movement": {
+    "Parked": {
+      "n": 19,
+      "injuries": 4,
+      "recall": 1.0,
+      "precision": 0.8
+    },
+    "Proceeding Straight": {
+      "n": 113,
+      "injuries": 14,
+      "recall": 0.5,
+      "precision": 0.27
+    },
+    "Stopped": {
+      "n": 151,
+      "injuries": 14,
+      "recall": 0.71,
+      "precision": 0.31
+    }
+  },
+  "by_state": {
+    "AZ": {
+      "n": 38,
+      "injuries": 3,
+      "recall": 0.67,
+      "precision": 0.33
+    },
+    "CA": {
+      "n": 161,
+      "injuries": 20,
+      "recall": 0.75,
+      "precision": 0.35
+    },
+    "GA": {
+      "n": 16,
+      "injuries": 3,
+      "recall": 0.0,
+      "precision": 0.0
+    },
+    "TX": {
+      "n": 91,
+      "injuries": 7,
+      "recall": 0.57,
+      "precision": 0.4
+    }
+  },
+  "top_text_terms_for_injury": [
+    "request waymo",
+    "northbound rightmost",
+    "cyclist",
+    "suv near",
+    "minivan",
+    "rear waymo",
+    "high rate",
+    "scooter",
+    "high",
+    "ground",
+    "slowing queue",
+    "car continued",
+    "short",
+    "turn light",
+    "lane proceeding"
+  ],
+  "lr_top_positive": {
+    "flag__has_passenger": 1.388,
+    "cat__crash_with_Non-Motorist: Cyclist": 0.942,
+    "flag__flag_cp_contact_area_front_right": 0.613,
+    "flag__flag_cp_contact_area_front": 0.599,
+    "flag__flag_sv_contact_area_front": 0.566,
+    "cat__state_GA": 0.511,
+    "flag__passenger_not_belted": 0.463,
+    "flag__flag_sv_contact_area_right": 0.422,
+    "cat__sv_movement_Stopped": 0.369,
+    "cat__cp_movement_Traveling Wrong Way": 0.357
+  },
+  "lr_top_negative": {
+    "cat__crash_with_Other, see Narrative": -0.907,
+    "flag__flag_cp_contact_area_unknown": -0.781,
+    "cat__cp_movement_Passing": -0.726,
+    "cat__crash_with_Heavy Truck": -0.621,
+    "cat__company_Avride Inc.": -0.463,
+    "cat__crash_with_Pickup Truck": -0.46,
+    "flag__flag_cp_contact_area_right": -0.439,
+    "cat__crash_with_Bus": -0.391
+  },
+  "decision_tree_rules": "|--- flag__has_passenger <= 0.50\n|   |--- flag__flag_cp_contact_area_front_right <= 0.50\n|   |   |--- flag__flag_sv_contact_area_front <= 0.50\n|   |   |   |--- num__sv_speed_mph <= 0.58\n|   |   |   |   |--- truncated branch of depth 3\n|   |   |   |--- num__sv_speed_mph >  0.58\n|   |   |   |   |--- class: 0\n|   |   |--- flag__flag_sv_contact_area_front >  0.50\n|   |   |   |--- class: 0\n|   |--- flag__flag_cp_contact_area_front_right >  0.50\n|   |   |--- cat__state_CA <= 0.50\n|   |   |   |--- class: 1\n|   |   |--- cat__state_CA >  0.50\n|   |   |   |--- class: 0\n|--- flag__has_passenger >  0.50\n|   |--- flag__flag_cp_contact_area_unknown <= 0.50\n|   |   |--- flag__flag_cp_contact_area_right <= 0.50\n|   |   |   |--- cat__state_TX <= 0.50\n|   |   |   |   |--- truncated branch of depth 5\n|   |   |   |--- cat__state_TX >  0.50\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |--- flag__flag_cp_contact_area_right >  0.50\n|   |   |   |--- class: 0\n|   |--- flag__flag_cp_contact_area_unknown >  0.50\n|   |   |--- class: 0\n",
+  "dt_top_importances": {
+    "flag__has_passenger": 0.428,
+    "flag__flag_cp_contact_area_unknown": 0.137,
+    "flag__flag_cp_contact_area_right": 0.082,
+    "cat__state_CA": 0.067,
+    "cat__state_TX": 0.055,
+    "cat__cp_movement_Proceeding Straight": 0.046,
+    "flag__flag_cp_contact_area_front_right": 0.041,
+    "cat__time_of_day_Night (20-6)": 0.039,
+    "num__hour": 0.033,
+    "flag__flag_sv_contact_area_front": 0.027
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "raw_rows": 1792,
+  "raw_columns": 116,
+  "exact_duplicate_rows": 0,
+  "updated_report_versions_removed": 47,
+  "unique_incidents": 1744,
+  "unknown_severity_dropped": 28,
+  "final_rows": 1716,
+  "injury_crashes": 178,
+  "injury_rate": 0.1037,
+  "severity_counts": {
+    "Property Damage. No Injured Reported": 1458,
+    "Minor W/O Hospitalization": 114,
+    "No Injured Reported": 80,
+    "Minor W/ Hospitalization": 42,
+    "Moderate W/ Hospitalization": 9,
+    "Serious W/ Hospitalization": 6,
+    "Moderate W/O Hospitalization": 5,
+    "Fatality": 2
+  },
+  "date_range": [
+    "2025-04-01",
+    "2026-10-01"
+  ],
+  "missing_share_key_columns": {
+    "Driver / Operator Type": 0.835,
+    "CP Pre-Crash Movement": 0.067,
+    "State": 0.001,
+    "Roadway Type": 0.0,
+    "Crash With": 0.0,
+    "SV Pre-Crash Movement": 0.0,
+    "Incident Time (24:00)": 0.0,
+    "SV Precrash Speed (MPH)": 0.0,
+    "Were All Passengers Belted?": 0.0,
+    "Narrative": 0.0
+  },
+  "unknown_category_share": {
+    "Roadway Type": 0.001,
+    "Crash With": 0.0,
+    "SV Pre-Crash Movement": 0.001
+  },
+  "narrative_redacted": 11,
+  "av_was_stopped_share": 0.434,
+  "av_stopped_or_parked_share": 0.51,
+  "av_struck_from_rear_share": 0.217,
+  "speed_mph_median": 0.0,
+  "speed_mph_zero_share": 0.515,
+  "company_counts": {
+    "Waymo LLC": 1423,
+    "Avride Inc.": 89,
+    "Zoox, Inc.": 84,
+    "Other": 56,
+    "Tesla, Inc.": 43,
+    "May Mobility": 21
+  },
+  "state_counts": {
+    "CA": 882,
+    "TX": 358,
+    "AZ": 222,
+    "GA": 94,
+    "FL": 61,
+    "NV": 54,
+    "Other": 45
+  },
+  "injury_rate_by_speed": {
+    "0 (stopped)": [
+      0.11,
+      884
+    ],
+    "1-10": [
+      0.081,
+      456
+    ],
+    "11-20": [
+      0.12,
+      192
+    ],
+    "21-30": [
+      0.105,
+      114
+    ],
+    "31+": [
+      0.129,
+      70
+    ]
+  }
+}
